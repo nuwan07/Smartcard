@@ -1,0 +1,8 @@
+✔ Arduino Uno
+✔ RFID RC522 Reader
+✔ RFID Smart Cards
+✔ LCD 16x2
+✔ Wi-Fi / GSM Module (IoT part show කරන්න)
+✔ Backend Server + Database
+✔ Power Supply
+✔ Jumper Wires / Breadboard
